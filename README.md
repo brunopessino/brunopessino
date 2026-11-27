@@ -13,12 +13,55 @@
 
 <p align="center">
   Crio sistemas web completos, do front-end ao back-end, para resolver problemas reais de pessoas e negócios.<br />
-  Já coloquei no ar uma <b>loja online com API, banco de dados e pagamentos</b> e o <b>site da campanha de Natal de uma instituição social</b>.
+  Já coloquei no ar uma <b>loja online com API, banco de dados e pagamentos</b> e a <b>plataforma de Natal de um projeto social</b>, em React e TypeScript, com 90 testes automatizados.
 </p>
 
 ---
 
 ## 🚀 Projetos em destaque
+
+### 🎄 Apadrinhamento MK 2.0 · plataforma de Natal do Meu Kantinho Centro de Cultura
+
+Plataforma de apadrinhamento de Natal de um projeto social de música no Rio de Janeiro. As pessoas escolhem um participante no catálogo e se comprometem a presenteá-lo; a equipe acompanha tudo por um painel. **Reescrevi do zero** a versão de 2025 e está **no ar, em uso na campanha de 2026**. Trabalho voluntário.
+
+<table>
+<tr>
+<td width="55%" valign="top">
+<a href="https://natal-meukantinho.netlify.app"><img src="https://raw.githubusercontent.com/brunopessino/apadrinhamento-mk-2.0/main/docs/portfolio/home.png" alt="Página inicial do Apadrinhamento MK 2.0" /></a>
+</td>
+<td width="45%" valign="top">
+
+- ⚛️ **React 19 + TypeScript (strict)**, Vite e Tailwind CSS
+- 🔒 **Apadrinhamento atômico:** transação no Firestore + Security Rules; com duas confirmações ao mesmo tempo, só uma é aceita
+- 🛡️ **Privacidade por design:** dados públicos e privados separados
+- 🧑‍💼 **Painel `/admin`** com perfis de acesso, relatórios em Excel/CSV e histórico de auditoria
+- 📥 **Importação do Google Forms** com detecção de duplicados e fotos ligadas a cada pessoa
+- 🧪 **90 testes automatizados:** Vitest, Testing Library, Playwright e Firebase Emulator
+- 📱 Responsivo de 320 a 1920 px, com acessibilidade (meta WCAG 2.2 AA)
+
+</td>
+</tr>
+</table>
+
+<a href="https://natal-meukantinho.netlify.app"><img src="./assets/buttons/ver-site.svg" alt="Ver site" /></a>
+<a href="https://github.com/brunopessino/apadrinhamento-mk-2.0"><img src="./assets/buttons/codigo-2-0.svg" alt="Código da versão 2.0" /></a>
+<a href="https://github.com/brunopessino/apadrinhamento-mk"><img src="./assets/buttons/codigo-2025.svg" alt="Código da versão 2025" /></a>
+
+<details>
+<summary><b>Telas e tecnologias</b></summary>
+<br />
+
+| Catálogo | Painel administrativo |
+|---|---|
+| <img src="https://raw.githubusercontent.com/brunopessino/apadrinhamento-mk-2.0/main/docs/portfolio/catalogo.png" alt="Catálogo" /> | <img src="https://raw.githubusercontent.com/brunopessino/apadrinhamento-mk-2.0/main/docs/portfolio/admin-painel.png" alt="Painel administrativo" /> |
+
+React 19 · TypeScript · Vite · Tailwind CSS · Firebase (Auth, Firestore, Storage, Security Rules) · Vitest · Testing Library · Playwright · Netlify
+
+> Imagens feitas no modo de demonstração, com nomes e fotos fictícios.
+
+</details>
+
+<br />
 
 <table>
 <tr>
@@ -32,7 +75,7 @@ Loja online, painel administrativo e API, tudo feito por mim.
 - 🧾 Carrinho e checkout em 4 etapas, com frete por bairro
 - 💠 **PIX gerado no navegador** no padrão do Banco Central (BR Code/EMV + CRC16)
 - 📊 Painel do dono com dashboard, atualização automática e alerta sonoro de pedido novo
-- 🔐 API REST com login por JWT e senhas com bcrypt
+- 🔐 API REST em Node.js e Express, com login por JWT e senhas com bcrypt
 - 💳 Integração com Mercado Pago (Checkout Pro + webhook) pronta no código
 
 <a href="https://naturaldorusso.netlify.app"><img src="./assets/buttons/ver-loja.svg" alt="Ver loja" /></a>
@@ -51,37 +94,8 @@ HTML · CSS · JavaScript puro · Fetch API · Node.js · Express · MySQL (7 ta
 </td>
 <td width="50%" valign="top">
 
-### 🎄 Apadrinhamento MK 2.0
-**Campanha de Natal 2026 · Meu Kantinho Centro de Cultura**
-
-Site da campanha de apadrinhamento de Natal de uma instituição social. Trabalho voluntário.
-
-- ⚛️ Front-end em **React + TypeScript**, com Vite e Tailwind CSS
-- 🔥 Firebase Authentication, Firestore e Storage
-- 🛠️ Painel administrativo para a equipe gerenciar a campanha
-- 📥 Importação dos cadastros vindos do Google Forms/Sheets
-- 🕰️ A versão de 2025 automatizou o processo que a equipe fazia à mão, sem apadrinhamentos duplicados
-
-<a href="https://natal-meukantinho.netlify.app"><img src="./assets/buttons/ver-site.svg" alt="Ver site" /></a>
-<a href="https://github.com/brunopessino/apadrinhamento-mk"><img src="./assets/buttons/codigo-2025.svg" alt="Código da versão 2025" /></a>
-<img src="./assets/buttons/privado.svg" alt="Versão 2.0 em repositório privado" />
-
-<details>
-<summary><b>Tecnologias</b></summary>
-<br />
-
-React · TypeScript · Vite · Tailwind CSS · Firebase (Auth, Firestore, Storage) · Netlify<br />
-Versão 2025: HTML · CSS · JavaScript · Firebase Firestore
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🩺 DiagnoPC · sistema especialista de diagnóstico de computadores
-**Projeto acadêmico · UVA**
+### 🩺 DiagnoPC
+**Sistema especialista · projeto acadêmico UVA**
 
 Faz a triagem de problemas comuns de computador com perguntas de sim, não e não sei, e explica cada conclusão.
 
