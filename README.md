@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Disponível_para_vagas-Full_Stack_·_Front--end_·_Back--end-22c55e?style=for-the-badge" alt="Disponível para vagas" />
+  <img src="./assets/disponivel.svg" alt="Disponível para vagas: Full Stack, Front-end ou Back-end" />
 </p>
 
 <p align="center">
@@ -35,10 +35,10 @@ Loja online, painel administrativo e API, tudo feito por mim.
 - 🔐 API REST com login por JWT e senhas com bcrypt
 - 💳 Integração com Mercado Pago (Checkout Pro + webhook) pronta no código
 
-<a href="https://naturaldorusso.netlify.app"><img src="https://img.shields.io/badge/Ver_loja-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver loja" /></a>
-<a href="https://painel-naturaldorusso.netlify.app"><img src="https://img.shields.io/badge/Ver_painel-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver painel" /></a>
-<a href="https://github.com/brunopessino/natural-do-russo-frontend"><img src="https://img.shields.io/badge/Front--end-181717?style=flat-square&logo=github&logoColor=white" alt="Código do front-end" /></a>
-<a href="https://github.com/brunopessino/natural-do-russo-backend-public"><img src="https://img.shields.io/badge/API-181717?style=flat-square&logo=github&logoColor=white" alt="Código da API" /></a>
+<a href="https://naturaldorusso.netlify.app"><img src="./assets/buttons/ver-loja.svg" alt="Ver loja" /></a>
+<a href="https://painel-naturaldorusso.netlify.app"><img src="./assets/buttons/ver-painel.svg" alt="Ver painel" /></a>
+<a href="https://github.com/brunopessino/natural-do-russo-frontend"><img src="./assets/buttons/codigo-front-end.svg" alt="Código do front-end" /></a>
+<a href="https://github.com/brunopessino/natural-do-russo-backend-public"><img src="./assets/buttons/codigo-api.svg" alt="Código da API" /></a>
 
 <details>
 <summary><b>Tecnologias</b></summary>
@@ -62,9 +62,9 @@ Site da campanha de apadrinhamento de Natal de uma instituição social. Trabalh
 - 📥 Importação dos cadastros vindos do Google Forms/Sheets
 - 🕰️ A versão de 2025 automatizou o processo que a equipe fazia à mão, sem apadrinhamentos duplicados
 
-<a href="https://natal-meukantinho.netlify.app"><img src="https://img.shields.io/badge/Ver_site-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver site" /></a>
-<a href="https://github.com/brunopessino/apadrinhamento-mk"><img src="https://img.shields.io/badge/Versão_2025-181717?style=flat-square&logo=github&logoColor=white" alt="Código da versão 2025" /></a>
-<img src="https://img.shields.io/badge/2.0-repositório_privado-555?style=flat-square" alt="Versão 2.0 em repositório privado" />
+<a href="https://natal-meukantinho.netlify.app"><img src="./assets/buttons/ver-site.svg" alt="Ver site" /></a>
+<a href="https://github.com/brunopessino/apadrinhamento-mk"><img src="./assets/buttons/codigo-2025.svg" alt="Código da versão 2025" /></a>
+<img src="./assets/buttons/privado.svg" alt="Versão 2.0 em repositório privado" />
 
 <details>
 <summary><b>Tecnologias</b></summary>
@@ -89,7 +89,7 @@ Faz a triagem de problemas comuns de computador com perguntas de sim, não e nã
 - 🖥️ Versão no terminal e **interface web**, as duas usando o mesmo motor
 - ✅ **Testes automatizados** (unittest) para todos os cenários do projeto
 
-<a href="https://github.com/brunopessino/DiagnoPC"><img src="https://img.shields.io/badge/Ver_código-181717?style=flat-square&logo=github&logoColor=white" alt="Ver código" /></a>
+<a href="https://github.com/brunopessino/DiagnoPC"><img src="./assets/buttons/ver-codigo.svg" alt="Ver código" /></a>
 
 </td>
 </tr>
