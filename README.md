@@ -1,107 +1,127 @@
-# Olá! Eu sou o Bruno Pessino 👋
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Bruno Pessino · Desenvolvedor Full Stack" />
+</p>
 
-### Assistente de TI Jr. | Estudante de Engenharia de Software | Desenvolvedor de Software
+<p align="center">
+  <img src="https://img.shields.io/badge/Disponível_para_vagas-Full_Stack_·_Front--end_·_Back--end-22c55e?style=for-the-badge" alt="Disponível para vagas" />
+</p>
 
-Sou Assistente de TI Jr. e estudante de Engenharia de Software, apaixonado por utilizar a tecnologia para resolver problemas reais.
+<p align="center">
+  <a href="https://linkedin.com/in/brunopessino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:brunopessino.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
 
-Atualmente, busco evoluir continuamente como desenvolvedor por meio de projetos práticos, aplicando conhecimentos de desenvolvimento de software para criar soluções que gerem valor para empresas e pessoas.
+<p align="center">
+  Crio sistemas web completos, do front-end ao back-end, para resolver problemas reais de pessoas e negócios.<br />
+  Já coloquei no ar uma <b>loja online com API, banco de dados e pagamentos</b> e o <b>site da campanha de Natal de uma instituição social</b>.
+</p>
 
 ---
 
-## 💼 Sobre mim
+## 🚀 Projetos em destaque
 
-- 💼 Atualmente atuo como **Assistente de TI Jr.**
-- 🎓 Estudante de **Engenharia de Software** na **Universidade Veiga de Almeida (UVA)**.
-- 💻 Desenvolvedor focado em transformar necessidades reais em soluções tecnológicas.
-- 🚀 Construindo um portfólio baseado em projetos desenvolvidos para situações reais e desafios práticos.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🛒 Natural do Russo
+**Sistema de pedidos online · full stack**
 
-## 🚀 Projeto em destaque
+Loja online, painel administrativo e API, tudo feito por mim.
 
-### 🎄 Apadrinhamento MK
+- 🧾 Carrinho e checkout em 4 etapas, com frete por bairro
+- 💠 **PIX gerado no navegador** no padrão do Banco Central (BR Code/EMV + CRC16)
+- 📊 Painel do dono com dashboard, atualização automática e alerta sonoro de pedido novo
+- 🔐 API REST com login por JWT e senhas com bcrypt
+- 💳 Integração com Mercado Pago (Checkout Pro + webhook) pronta no código
 
-Aplicação web desenvolvida para automatizar a campanha de **Apadrinhamento de Natal** da instituição **Meu Kantinho**.
+<a href="https://naturaldorusso.netlify.app"><img src="https://img.shields.io/badge/Ver_loja-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver loja" /></a>
+<a href="https://painel-naturaldorusso.netlify.app"><img src="https://img.shields.io/badge/Ver_painel-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver painel" /></a>
+<a href="https://github.com/brunopessino/natural-do-russo-frontend"><img src="https://img.shields.io/badge/Front--end-181717?style=flat-square&logo=github&logoColor=white" alt="Código do front-end" /></a>
+<a href="https://github.com/brunopessino/natural-do-russo-backend-public"><img src="https://img.shields.io/badge/API-181717?style=flat-square&logo=github&logoColor=white" alt="Código da API" /></a>
 
-Após compreender o processo realizado manualmente pela equipe da instituição, desenvolvi uma solução integrada ao **Firebase Firestore**, permitindo que todo o fluxo de apadrinhamento fosse realizado de forma automática e atualizado em tempo real.
+<details>
+<summary><b>Tecnologias</b></summary>
+<br />
 
-### Principais resultados
+HTML · CSS · JavaScript puro · Fetch API · Node.js · Express · MySQL (7 tabelas) · TiDB Cloud com TLS · JWT · bcrypt · Multer · Mercado Pago · Netlify · Render
 
-- ✅ Automatização completa do processo de apadrinhamento.
-- ✅ Atualização dos dados em tempo real utilizando Firebase Firestore.
-- ✅ Eliminação de apadrinhamentos duplicados.
-- ✅ Centralização das informações da campanha.
-- ✅ Utilização durante toda a campanha de Natal de 2025.
+</details>
 
-> 🔒 O repositório será disponibilizado publicamente em breve.
+</td>
+<td width="50%" valign="top">
+
+### 🎄 Apadrinhamento MK 2.0
+**Campanha de Natal 2026 · Meu Kantinho Centro de Cultura**
+
+Site da campanha de apadrinhamento de Natal de uma instituição social. Trabalho voluntário.
+
+- ⚛️ Front-end em **React + TypeScript**, com Vite e Tailwind CSS
+- 🔥 Firebase Authentication, Firestore e Storage
+- 🛠️ Painel administrativo para a equipe gerenciar a campanha
+- 📥 Importação dos cadastros vindos do Google Forms/Sheets
+- 🕰️ A versão de 2025 automatizou o processo que a equipe fazia à mão, sem apadrinhamentos duplicados
+
+<a href="https://natal-meukantinho.netlify.app"><img src="https://img.shields.io/badge/Ver_site-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Ver site" /></a>
+<a href="https://github.com/brunopessino/apadrinhamento-mk"><img src="https://img.shields.io/badge/Versão_2025-181717?style=flat-square&logo=github&logoColor=white" alt="Código da versão 2025" /></a>
+<img src="https://img.shields.io/badge/2.0-repositório_privado-555?style=flat-square" alt="Versão 2.0 em repositório privado" />
+
+<details>
+<summary><b>Tecnologias</b></summary>
+<br />
+
+React · TypeScript · Vite · Tailwind CSS · Firebase (Auth, Firestore, Storage) · Netlify<br />
+Versão 2025: HTML · CSS · JavaScript · Firebase Firestore
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🩺 DiagnoPC · sistema especialista de diagnóstico de computadores
+**Projeto acadêmico · UVA**
+
+Faz a triagem de problemas comuns de computador com perguntas de sim, não e não sei, e explica cada conclusão.
+
+- 🧠 Motor de inferência em **Python**, baseado em regras, com encadeamento para frente
+- 🖥️ Versão no terminal e **interface web**, as duas usando o mesmo motor
+- ✅ **Testes automatizados** (unittest) para todos os cenários do projeto
+
+<a href="https://github.com/brunopessino/DiagnoPC"><img src="https://img.shields.io/badge/Ver_código-181717?style=flat-square&logo=github&logoColor=white" alt="Ver código" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Tecnologias
 
-### Front-end
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-### Banco de Dados
-
-![Firebase](https://img.shields.io/badge/Firebase-Firestore-orange)
-
-### Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
-
----
-
-## 📊 Estatísticas
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brunopessino&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunopessino&layout=compact&theme=transparent&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,nodejs,express&perline=9" alt="Front-end e back-end" /><br />
+  <img src="https://skillicons.dev/icons?i=python,mysql,firebase,git,github,vscode,netlify,figma&perline=8" alt="Banco de dados e ferramentas" />
 </p>
 
 ---
 
-## 📂 Projetos
+## 🎓 Formação
 
-| Projeto | Descrição |
-|---------|-----------|
-| 🎄 **Apadrinhamento MK** | Aplicação web para automatização da campanha de Apadrinhamento de Natal da instituição Meu Kantinho. |
-| 🚧 Em desenvolvimento | Novos projetos serão adicionados conforme meu portfólio evolui. |
+| Curso | Instituição | Situação |
+|---|---|---|
+| Engenharia de Software | Universidade Veiga de Almeida (UVA) | 4º período · conclusão prevista em 2029 |
+| Desenvolvimento Full Stack | Mate Academy | Cursando |
 
----
-
-## 📚 Atualmente estudando
-
-- Engenharia de Software
-- JavaScript
-- Git e GitHub
-- Desenvolvimento Web
-- Boas práticas de desenvolvimento
-- Arquitetura e documentação de projetos
+Também tenho experiência com **suporte de TI** (Service Desk N1, Microsoft 365 e suporte remoto), que me ensinou a entender o problema do usuário antes de pensar na solução.
 
 ---
 
-## 🎯 Objetivos
+## 📫 Vamos conversar?
 
-Meu objetivo é consolidar minha carreira como Desenvolvedor de Software, participando de projetos que gerem impacto real para empresas e pessoas.
+Se você está contratando ou quer trocar uma ideia sobre algum projeto, me chama no
+[LinkedIn](https://linkedin.com/in/brunopessino) ou pelo e-mail **brunopessino.dev@gmail.com**.
 
-Busco evoluir continuamente por meio da prática, desenvolvendo soluções bem estruturadas, escaláveis e orientadas à resolução de problemas.
-
----
-
-## 📫 Vamos nos conectar
-
-- 💼 LinkedIn: https://linkedin.com/in/brunopessino
-- 💻 GitHub: https://github.com/brunopessino
-
-Estou sempre aberto para trocar experiências, aprender novas tecnologias e colaborar em projetos.
-
----
-
-> *"A melhor forma de aprender tecnologia é utilizá-la para resolver problemas reais."*
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita!" />
+</p>
