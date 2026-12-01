@@ -111,6 +111,24 @@ Faz a triagem de problemas comuns de computador com perguntas de sim, não e nã
 
 ---
 
+## 🎨 Design de interfaces (Figma)
+
+### 👕 NEND · aplicativo de loja virtual de moda
+**Projeto acadêmico · UVA · UI/UX no Figma**
+
+Projeto completo de um app de loja virtual, do zero até o protótipo de alta fidelidade.
+
+- 🧭 Processo de UX: identidade da marca, moodboard, sitemap e guia de estilos
+- ✏️ Wireframes de baixa e de alta fidelidade
+- 📱 Mais de 20 telas: splash, login, cadastro, feed, categorias, favoritos, carrinho, produto, pesquisa, perfil e compra
+- 🎨 Estilos de texto e de cores organizados e grid de 4 colunas
+
+<a href="https://www.figma.com/design/K6nGJAzFVVc8dFozzda0nF/NEND"><img src="./assets/projetos/nend-telas.png" alt="Telas do app NEND no Figma" width="100%" /></a>
+
+<a href="https://www.figma.com/design/K6nGJAzFVVc8dFozzda0nF/NEND"><img src="./assets/buttons/ver-no-figma.svg" alt="Ver no Figma" /></a>
+
+---
+
 ## 🛠️ Tecnologias
 
 <p align="center">
